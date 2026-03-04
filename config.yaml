@@ -1,0 +1,33 @@
+paths:
+  dpe_raw: "data/raw/dpe_80.csv"
+  enedis_raw: "data/raw/enedis_80.csv"
+  out_dir: "data/processed"
+
+columns:
+  dpe:
+    etiquette_dpe: "etiquette_dpe"
+    identifiant_ban: "identifiant_ban"
+    score_ban: "score_ban"
+    statut_geocodage: "statut_geocodage"
+    x_ban: "coordonnee_cartographique_x_ban"
+    y_ban: "coordonnee_cartographique_y_ban"
+    surface_habitable_logement: "surface_habitable_logement"
+    annee_construction: "annee_construction"
+    type_batiment: "type_batiment"
+    type_energie_principale_chauffage: "type_energie_principale_chauffage"
+
+  enedis:
+    annee: "Année"
+    numero_voie: "Numéro de voie"
+    type_voie: "Type de voie"
+    libelle_voie: "Libellé de voie"
+    commune: "Nom Commune"
+    code_commune: "Code Commune"
+    nb_logements: "Nombre de logements"
+    conso_totale_mwh: "Consommation annuelle totale de l'adresse (MWh)"
+
+ban_api:
+  search_url: "https://api-adresse.data.gouv.fr/search/"
+  min_score: 0.5
+  pause_every: 50
+  pause_seconds: 0.2
